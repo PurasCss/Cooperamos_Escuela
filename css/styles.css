@@ -1,0 +1,112 @@
+* { box-sizing: border-box; }
+:root {
+  --purple: #7135ed;
+  --purple-dark: #5f22d8;
+  --lavender: #d2c5e8;
+  --panel: #dedbea;
+  --ink: #171719;
+  --muted: #68676b;
+}
+html { scroll-behavior: smooth; }
+body { margin: 0; color: var(--ink); background: #fff; font-family: "DM Sans", Arial, sans-serif; }
+a { color: inherit; text-decoration: none; }
+.site-header { height: 73px; border-bottom: 1px solid #ededed; box-shadow: 0 1px 3px rgba(0,0,0,.04); background: #fff; }
+.nav-wrap { max-width: 1190px; height: 100%; margin: auto; display: flex; align-items: center; justify-content: space-between; }
+.brand img { width: 140px; height: auto; display: block; }
+.main-nav { display: flex; align-items: center; gap: 29px; margin-left: auto; margin-right: 88px; font-size: 16px; }
+.main-nav a { transition: color .2s; }
+.main-nav a:hover { color: var(--purple); }
+.nav-actions { display: flex; gap: 9px; }
+.button { min-width: 150px; min-height: 46px; border-radius: 26px; display: inline-flex; align-items: center; justify-content: center; padding: 0 25px; font-weight: 700; font-size: 14px; transition: transform .2s, box-shadow .2s; }
+.button:hover { transform: translateY(-2px); }
+.button-primary { color: #fff; background: var(--purple); border: 1px solid var(--purple-dark); box-shadow: 0 7px 17px rgba(113,53,237,.22); }
+.button-outline { color: var(--purple); background: #fff; border: 2px solid var(--purple); }
+.button-small { min-width: 111px; min-height: 40px; border-radius: 12px; font-size: 16px; font-weight: 500; padding: 0 24px; }
+.nav-actions .button-primary { min-width: 120px; font-weight: 700; }
+.section-shell { max-width: 1240px; margin: 0 auto; }
+.hero { min-height: 625px; display: grid; grid-template-columns: 1.12fr .88fr; align-items: center; gap: 58px; padding: 45px 10px 68px 78px; }
+.hero-copy { padding-top: 0; }
+.hero h1 { font-family: Poppins, sans-serif; font-size: 46px; line-height: 1.45; letter-spacing: -1.7px; margin: 0 0 24px; font-weight: 800; }
+.hero-copy p { max-width: 650px; color: #77757a; font-size: 16px; line-height: 1.55; margin: 0; }
+.hero-actions { display: flex; gap: 26px; margin-top: 58px; padding-left: 3px; }
+.hero-actions .button-primary { box-shadow: 0 0 20px rgba(113,53,237,.5), 0 8px 16px rgba(0,0,0,.12); }
+.hero-art { display: flex; justify-content: center; align-items: center; overflow: hidden; }
+.hero-art img { width: 100%; max-width: 410px; height: 300px; object-fit: cover; object-position: center; }
+.testimonials { padding-top: 14px; }
+.testimonials > h2 { font-family: Poppins, sans-serif; font-size: 46px; font-weight: 800; letter-spacing: -1px; text-align: center; margin: 0; height: 155px; display: flex; align-items: center; justify-content: center; }
+.testimonial-band { background: var(--lavender); padding: 50px 20px 53px; }
+.testimonial-grid { max-width: 1238px; margin: 0 auto; display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+.testimonial-card { min-height: 256px; background: #f7f7f7; border: 3px solid var(--purple); border-radius: 11px; padding: 24px 28px 18px; display: flex; flex-direction: column; }
+.stars { color: var(--purple); font-size: 28px; line-height: 1; letter-spacing: 1px; margin-bottom: 23px; white-space: nowrap; }
+.quote { font-size: 14px; line-height: 1.8; font-style: italic; color: #333; margin: 0 0 16px; min-height: 56px; }
+.person { display: flex; align-items: center; gap: 13px; margin-top: auto; }
+.person img { width: 54px; height: 54px; border-radius: 50%; object-fit: cover; }
+.person h3 { font-family: Poppins, sans-serif; font-size: 20px; line-height: 1.2; margin: 0 0 2px; font-weight: 700; }
+.person span { font-size: 14px; }
+.modalities { padding: 38px 0 45px; }
+.modalities h2, .courses h2 { text-align: center; font-family: Poppins, sans-serif; font-size: 34px; font-weight: 500; margin: 0 0 70px; }
+.modality-grid { max-width: 848px; margin: 0 auto; display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.modality-card { min-height: 193px; border: 2px solid var(--purple); border-radius: 11px; padding: 17px 20px 19px; box-shadow: 0 5px 8px rgba(0,0,0,.08); background: #fff; }
+.modality-top { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 17px; }
+.modality-icon { display: inline-flex; align-items: center; justify-content: center; width: 44px; height: 44px; color: #fff; background: var(--purple); border-radius: 10px; font-size: 25px; font-weight: 600; }
+.tag { min-width: 130px; padding: 6px 14px; border: 1px solid var(--purple); border-radius: 20px; background: #bda3eb; color: #fff; font-size: 10px; text-align: center; white-space: nowrap; }
+.modality-card h3 { margin: 0 0 6px; font-size: 16px; font-weight: 700; }
+.modality-card p { color: #666; font-size: 13px; line-height: 1.65; margin: 0; }
+.courses { padding: 0 0 40px; }
+.courses h2 { margin: 0 0 100px; font-size: 36px; }
+.course-panel { max-width: 895px; margin: 0 auto; padding: 38px 38px 23px; background: var(--panel); border-radius: 17px; box-shadow: 0 9px 13px rgba(0,0,0,.08); display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; }
+.course-card { text-align: center; display: flex; flex-direction: column; align-items: center; }
+.course-image { width: 100%; height: 151px; position: relative; overflow: hidden; border-radius: 16px; }
+.course-image img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.level { position: absolute; right: 12px; top: 8px; padding: 5px 12px; border-radius: 20px; background: #a77be9; border: 1px solid var(--purple); color: #fff; font-size: 10px; }
+.course-card h3 { font-family: Poppins, sans-serif; font-size: 19px; line-height: 1.35; margin: 10px 0 5px; font-weight: 600; min-height: 52px; }
+.course-card p { font-size: 10px; line-height: 1.55; margin: 0 0 14px; min-height: 76px; }
+.course-meta { font-size: 10px; line-height: 1.55; margin-top: auto; margin-bottom: 17px; }
+.course-button { width: 100%; min-width: 0; min-height: 35px; font-size: 10px; border-radius: 20px; padding: 0 12px; }
+.accreditation { min-height: 570px; text-align: center; padding: 48px 20px 65px; display: flex; flex-direction: column; align-items: center; }
+.footer-logo { width: 230px; height: 190px; object-fit: contain; margin-bottom: 0; }
+.accreditation h2 { font-size: 34px; line-height: 1.08; font-weight: 500; margin: 0 0 16px; letter-spacing: .2px; }
+.accreditation p { color: #69676b; font-size: 12px; line-height: 1.55; margin: 0; }
+.accreditation .registry { margin-top: 19px; }
+@media (max-width: 1100px) {
+  .nav-wrap { padding: 0 24px; }
+  .main-nav { gap: 17px; margin-right: 25px; }
+  .section-shell { padding-left: 28px; padding-right: 28px; }
+  .hero { gap: 30px; }
+  .hero h1 { font-size: 38px; }
+  .testimonial-grid { max-width: 1000px; }
+}
+@media (max-width: 760px) {
+  .site-header { height: auto; }
+  .nav-wrap { min-height: 70px; flex-wrap: wrap; gap: 15px; padding: 14px 20px; }
+  .brand img { width: 125px; }
+  .main-nav { order: 3; width: 100%; overflow-x: auto; margin: 0; padding: 5px 0; gap: 22px; font-size: 14px; }
+  .nav-actions { margin-left: auto; }
+  .button-small { min-width: 82px; padding: 0 14px; font-size: 13px; }
+  .hero { min-height: auto; grid-template-columns: 1fr; padding: 70px 24px 65px; gap: 35px; }
+  .hero h1 { font-size: clamp(30px, 8vw, 42px); line-height: 1.25; }
+  .hero-copy p { font-size: 14px; }
+  .hero-actions { margin-top: 30px; gap: 12px; flex-wrap: wrap; }
+  .hero-actions .button { min-width: 135px; }
+  .hero-art img { max-width: 420px; height: auto; }
+  .testimonials > h2 { height: auto; padding: 45px 20px; font-size: 30px; line-height: 1.2; }
+  .testimonial-band { padding: 28px 20px; }
+  .testimonial-grid { grid-template-columns: 1fr; max-width: 430px; }
+  .testimonial-card { min-height: 220px; }
+  .modalities { padding: 45px 20px; }
+  .modalities h2, .courses h2 { font-size: 29px; margin-bottom: 35px; }
+  .modality-grid { grid-template-columns: 1fr; max-width: 480px; }
+  .modality-card { min-height: 175px; }
+  .courses { padding: 10px 20px 35px; }
+  .courses h2 { margin-bottom: 35px; }
+  .course-panel { grid-template-columns: 1fr; max-width: 420px; padding: 25px; gap: 35px; }
+  .course-image { height: 180px; }
+  .course-card h3 { min-height: 0; }
+  .course-card p { min-height: 0; font-size: 12px; }
+  .course-meta { font-size: 11px; }
+  .course-button { font-size: 12px; }
+  .accreditation { min-height: auto; padding: 45px 20px 65px; }
+  .footer-logo { width: 190px; height: 155px; }
+  .accreditation h2 { font-size: 27px; }
+  .accreditation p br { display: none; }
+}
